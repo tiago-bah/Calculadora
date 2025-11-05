@@ -1,3 +1,3 @@
 function insertToDisplay(data){
-    console.log(`data`);
+   document.getElementById('gaga').textContent(data)
 }
