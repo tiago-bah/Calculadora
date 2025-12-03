@@ -6,41 +6,49 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculadora / TC</title>
     <link rel="stylesheet" href="../CSS/style.css">
-    <link rel="stylesheet" href="../Js/index.js">
 </head>
 
 <body>
 
     <h1>Tiago Cardoso</h1>
+
     <div class="img">
         <img src="../Src/img/icons8-hello-kitty.svg" alt=""><br>
         <img src="../Src/img/icons8-hello-kitty.svg" alt=""><br>
         <img src="../Src/img/icons8-hello-kitty.svg" alt="">
     </div>
+
     <div class="calculadora">
         <div class="lala" id="gaga"></div>
+
         <div class="buttons">
-            <button>C</button>
-            <button>&lt;</button>
+            <button onclick="clearDisplay()">C</button>
+            <button onclick="backspace()">&lt;</button>
             <button onclick="insertToDisplay('/')">/</button>
-            <button onclick="insertToDisplay('x')">x</button>
+            <button onclick="insertToDisplay('*')">x</button>
+
             <button onclick="insertToDisplay('7')">7</button>
             <button onclick="insertToDisplay('8')">8</button>
             <button onclick="insertToDisplay('9')">9</button>
             <button onclick="insertToDisplay('-')">-</button>
+
             <button onclick="insertToDisplay('4')">4</button>
             <button onclick="insertToDisplay('5')">5</button>
             <button onclick="insertToDisplay('6')">6</button>
             <button onclick="insertToDisplay('+')">+</button>
+
             <button onclick="insertToDisplay('1')">1</button>
             <button onclick="insertToDisplay('2')">2</button>
             <button onclick="insertToDisplay('3')">3</button>
-            <button class="ziro">0</button>
-            <button onclick="insertToDisplay('.')">.</button>
-            <button class="ingual">=</button>
 
+            <button class="ziro" onclick="insertToDisplay('0')">0</button>
+            <button onclick="insertToDisplay('.')">.</button>
+            <button class="ingual" onclick="calculate()">=</button>
         </div>
     </div>
+
+   
+    <script src="../Js/index.js"></script>
 </body>
 
 </html>
