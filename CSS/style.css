@@ -55,6 +55,15 @@ button:hover{
     height: 100%;
     grid-column: 4;
 }
+#gaga {
+    text-align: right; /* ou center, se quiser tudo centralizado */
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; /* ou center */
+    padding: 10px;
+    font-size: 30px;
+}
+
 img{
     height: 50px;
 }
